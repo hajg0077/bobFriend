@@ -1,0 +1,34 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <!--  Material 기반이라 필요 없는데 오류나서 넣음 -->
+    <style name="Theme.BobFriend.AppCompat" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryVariant</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+
+    <style name="Base.Theme.BobFriend" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:background">@color/bg_default</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="fontFamily">sans-serif</item>
+    </style>
+
+    <!-- Theme.BobFriend는 Base를 상속 -->
+    <style name="Theme.BobFriend" parent="Base.Theme.BobFriend" />
+
+    <!-- ⚡ 스플래시 테마 정의 (별도의 style) -->
+    <style name="Theme.BobFriend.Splash" parent="Theme.SplashScreen">
+        <!-- 로딩 시 보여줄 애니메이션 아이콘 (로고 이미지) -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <!-- 배경 색 (보통 흰색 또는 브랜드 컬러) -->
+        <item name="windowSplashScreenBackground">@color/white</item>
+        <!-- 스플래시 이후 적용할 진짜 앱 테마 -->
+        <item name="postSplashScreenTheme">@style/Theme.BobFriend</item>
+    </style>
+</resources>

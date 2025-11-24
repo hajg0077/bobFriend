@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="@color/bg_default">
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MBTI를 선택해주세요"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:fontFamily="sans-serif"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="10dp" />
+
+    <GridLayout
+        android:id="@+id/gridMbtiButtons"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:rowCount="4"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="32dp"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <Button
+            android:id="@+id/btnISTJ"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:text="ISTJ"
+            android:background="@drawable/bg_mbti_btn"
+            android:textColor="@color/text_primary"
+            android:fontFamily="sans-serif"/>
+
+        <Button
+            android:id="@+id/btnISFJ"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:text="ISFJ"
+            android:background="@drawable/bg_mbti_btn"
+            android:textColor="@color/text_primary"
+            android:fontFamily="sans-serif"/>
+
+        <Button
+            android:id="@+id/btnISTP"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:text="ISTP"
+            android:background="@drawable/bg_mbti_btn"
+            android:textColor="@color/text_primary"
+            android:fontFamily="sans-serif"/>
+
+        <Button
+            android:id="@+id/btnISFP"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:text="ISFP"
+            android:background="@drawable/bg_mbti_btn"
+            android:textColor="@color/text_primary"
+            android:fontFamily="sans-serif"/>
+
+        <Button
+            android:id="@+id/btnINTJ"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:text="INTJ"
+            android:background="@drawable/bg_mbti_btn"
+            android:textColor="@color/text_primary"
+            android:fontFamily="sans-serif"/>
+
+        <Button
+            android:id="@+id/btnINFJ"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:text="INFJ"
+            android:background="@drawable/bg_mbti_btn"
+            android:textColor="@color/text_primary"
+            android:fontFamily="sans-serif"/>
+
+
+        <Button
+            android:id="@+id/btnINTP"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:text="INTP"
+            android:background="@drawable/bg_mbti_btn"
+            android:textColor="@color/text_primary"
+            android:fontFamily="sans-serif"/>
+
+        <Button
+            android:id="@+id/btnINFP"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:text="INFP"
+            android:background="@drawable/bg_mbti_btn"
+            android:textColor="@color/text_primary"
+            android:fontFamily="sans-serif"/>
+
+        <Button
+            android:id="@+id/btnESTJ"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:text="ESTJ"
+            android:background="@drawable/bg_mbti_btn"
+            android:textColor="@color/text_primary"
+            android:fontFamily="sans-serif"/>
+
+        <Button
+            android:id="@+id/btnESFJ"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:text="ESFJ"
+            android:background="@drawable/bg_mbti_btn"
+            android:textColor="@color/text_primary"
+            android:fontFamily="sans-serif"/>
+
+
+        <Button
+            android:id="@+id/btnESTP"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:text="ESTP"
+            android:background="@drawable/bg_mbti_btn"
+            android:textColor="@color/text_primary"
+            android:fontFamily="sans-serif"/>
+
+        <Button
+            android:id="@+id/btnESFP"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:text="ESFP"
+            android:background="@drawable/bg_mbti_btn"
+            android:textColor="@color/text_primary"
+            android:fontFamily="sans-serif"/>
+
+        <Button
+            android:id="@+id/btnENTJ"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:text="ENTJ"
+            android:background="@drawable/bg_mbti_btn"
+            android:textColor="@color/text_primary"
+            android:fontFamily="sans-serif"/>
+
+        <Button
+            android:id="@+id/btnENFJ"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:text="ENFJ"
+            android:background="@drawable/bg_mbti_btn"
+            android:textColor="@color/text_primary"
+            android:fontFamily="sans-serif"/>
+
+        <Button
+            android:id="@+id/btnENTP"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:text="ENTP"
+            android:background="@drawable/bg_mbti_btn"
+            android:textColor="@color/text_primary"
+            android:fontFamily="sans-serif"/>
+
+        <Button
+            android:id="@+id/btnENFP"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:text="ENFP"
+            android:background="@drawable/bg_mbti_btn"
+            android:textColor="@color/text_primary"
+            android:fontFamily="sans-serif"/>
+    </GridLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

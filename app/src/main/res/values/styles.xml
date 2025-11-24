@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="PrimaryButton" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">#3A86FF</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="fontFamily">@font/pretendard_regular</item>
+        <item name="shapeAppearanceOverlay">@style/ButtonShape</item>
+    </style>
+
+
+    <style name="SecondaryButton" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">#3A86FF</item>
+        <item name="android:textColor">#3A86FF</item>
+        <item name="android:fontFamily">@font/pretendard_regular</item>
+        <item name="shapeAppearanceOverlay">@style/ButtonShape</item>
+    </style>
+
+    <style name="ButtonShape" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+</resources>

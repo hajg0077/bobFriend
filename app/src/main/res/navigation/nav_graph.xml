@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    app:startDestination="@id/mainMapFragment">
+
+    <fragment
+        android:id="@+id/mainFragment"
+        android:name="com.example.bobfriend.ui.main.MainFragment"
+        android:label="Main"
+        tools:layout="@layout/fragment_main"/>
+
+    <fragment
+        android:id="@+id/mainMapFragment"
+        android:name="com.example.bobfriend.ui.map.MainMapFragment"
+        android:label="지도"
+        tools:layout="@layout/fragment_main_map" />
+
+    <fragment
+        android:id="@+id/chatListFragment"
+        android:name="com.example.bobfriend.ui.chat.ChatListFragment"
+        android:label="채팅"
+        tools:layout="@layout/fragment_chat_list" />
+
+    <!-- 설정 화면 -->
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.bobfriend.ui.settings.SettingsFragment"
+        android:label="Settings" >
+
+        <!-- 거리 설정 -->
+        <action
+            android:id="@+id/action_settings_to_distanceSettings"
+            app:destination="@id/distanceSettingsFragment" />
+
+        <!-- 차단 관리 -->
+        <action
+            android:id="@+id/action_settings_to_blockList"
+            app:destination="@id/blockListFragment" />
+
+        <!-- 계정 관리 -->
+        <action
+            android:id="@+id/action_settings_to_accountSettings"
+            app:destination="@id/accountSettingsFragment" />
+
+        <!-- 프로필 설정 -->
+        <action
+            android:id="@+id/action_settings_to_profileSettings"
+            app:destination="@id/profileSettingsFragment" />
+    </fragment>
+
+    <!-- 설정 -> 계정 설정 화면 -->
+    <fragment
+        android:id="@+id/accountSettingsFragment"
+        android:name="com.example.bobfriend.ui.settings.account.AccountSettingsFragment"
+        android:label="계정 설정" />
+
+    <!-- 설정 -> 거리 설정 화면 -->
+    <fragment
+        android:id="@+id/distanceSettingsFragment"
+        android:name="com.example.bobfriend.ui.settings.distance.DistanceSettingsFragment"
+        android:label="거리 설정" />
+
+    <!-- 설정 -> 프로필 설정 화면 -->
+    <fragment
+        android:id="@+id/profileSettingsFragment"
+        android:name="com.example.bobfriend.ui.settings.profile.ProfileSettingsFragment"
+        android:label="프로필 설정" />
+
+    <!-- 설정 -> 차단 설정 화면 -->
+    <fragment
+        android:id="@+id/blockListFragment"
+        android:name="com.example.bobfriend.ui.settings.block.BlockListFragment"
+        android:label="차단 설정" />
+</navigation>

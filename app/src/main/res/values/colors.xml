@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="chat_bubble_mine">#DCF8C6</color> <!-- 연초록 -->
+    <color name="chat_bubble_theirs">#FFFFFF</color> <!-- 하양 -->
+    <color name="chat_deleted_text">#888888</color> <!-- 진회색 -->
+    <color name="chat_deleted_background">#F0F0F0</color>
+
+
+    <!-- 배경 & 텍스트 -->
+    <color name="bg_default">#FAFAFA</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#AAAAAA</color>
+
+    <!-- 포인트 컬러 -->
+    <color name="colorPrimary">#3A86FF</color>
+    <color name="colorPrimaryVariant">#005BBB</color>
+    <color name="colorAccent">#FFADAD</color>
+
+    <!-- 버튼 등 -->
+    <color name="buttonPrimary">#3A86FF</color>
+    <color name="buttonSecondary">#E0ECFF</color>
+
+    <!-- 말풍선 -->
+    <color name="chatMy">#D0E8FF</color>
+    <color name="chatOther">#EDEDED</color>
+
+    <color name="kakao_yellow">#FEE500</color>
+    <color name="google_blue">#4285F4</color>
+
+    <color name="bg_default_dark">#121212</color>
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_secondary_dark">#BBBBBB</color>
+</resources>

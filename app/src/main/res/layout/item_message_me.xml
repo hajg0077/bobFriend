@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="60dp"
+    android:paddingEnd="12dp"
+    android:paddingTop="4dp"
+    android:paddingBottom="4dp">
+
+    <!-- 상태 아이콘 (전송 중, 실패 등) -->
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🔄"
+        android:textSize="12sp"
+        android:textColor="@android:color/holo_red_dark"
+        android:fontFamily="sans-serif"
+        android:layout_marginTop="4dp"
+        android:clickable="true"
+        android:focusable="true"
+        app:layout_constraintEnd_toStartOf="@id/tvMessage"
+        app:layout_constraintTop_toTopOf="@id/tvMessage"
+        app:layout_constraintBottom_toBottomOf="@id/tvMessage" />
+
+    <!-- 내 메시지 말풍선 -->
+    <TextView
+        android:id="@+id/tvMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="메시지 내용"
+        android:textSize="14sp"
+        android:maxWidth="250dp"
+        android:textColor="@android:color/white"
+        android:fontFamily="sans-serif"
+        android:padding="10dp"
+        android:background="@drawable/bg_message_me"
+        android:backgroundTint="@color/chat_bubble_mine"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

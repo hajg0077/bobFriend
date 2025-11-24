@@ -1,0 +1,113 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+    id 'com.google.gms.google-services'
+    id 'kotlin-kapt'
+}
+
+android {
+    namespace 'com.example.bobfriend'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.example.bobfriend"
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        // 🔽 추가: props에 local.properties 읽기
+        def props = new Properties()
+        props.load(new FileInputStream(rootProject.file("local.properties")))
+
+        // 🔽 cloudinary_url도 안전하게 props에서 가져오기
+        def cloudinaryUrl = props['cloudinary_url']
+
+        buildConfigField "String", "CLOUD_NAME", "\"${props['cloud_name']}\""
+        buildConfigField "String", "CLOUDINARY_API_KEY", "\"${props['cloudinary_api_key']}\""
+        buildConfigField "String", "CLOUDINARY_API_SECRET", "\"${props['cloudinary_api_secret']}\""
+        buildConfigField "String", "CLOUDINARY_URL", "\"${cloudinaryUrl}\""
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+    buildFeatures {
+        buildConfig true
+        viewBinding true
+        dataBinding true
+    }
+}
+
+
+dependencies {
+    implementation platform("com.google.firebase:firebase-bom:33.2.0")
+
+    // Core AndroidX
+    implementation 'androidx.core:core-ktx:1.13.1'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.11.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+
+    // Firebase
+    implementation 'com.google.firebase:firebase-auth-ktx'
+    implementation 'com.google.firebase:firebase-database-ktx'
+    implementation 'com.google.firebase:firebase-storage-ktx'
+    implementation 'com.google.firebase:firebase-analytics-ktx'
+    implementation 'com.google.firebase:firebase-messaging-ktx'
+
+    // Google Play Services
+    implementation 'com.google.android.gms:play-services-auth:21.0.0'
+    implementation 'com.google.android.gms:play-services-location:21.0.1'
+    implementation 'com.google.android.gms:play-services-maps:19.2.0'
+
+    // Room
+    implementation "androidx.room:room-runtime:2.6.1"
+    implementation "androidx.room:room-ktx:2.6.1"
+    kapt "androidx.room:room-compiler:2.6.1"
+
+    // Lifecycle + Coroutines
+    implementation "androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0"
+    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3"
+
+    // Navigation
+    implementation "androidx.navigation:navigation-fragment-ktx:2.7.7"
+    implementation "androidx.navigation:navigation-ui-ktx:2.7.7"
+
+    // UI
+    implementation 'de.hdodenhof:circleimageview:3.1.0'
+    implementation "androidx.viewpager2:viewpager2:1.0.0"
+    implementation "androidx.core:core-splashscreen:1.0.1"
+    implementation 'com.github.bumptech.glide:glide:4.16.0'
+    implementation 'com.github.dhaval2404:imagepicker:2.1'
+    implementation 'com.google.maps.android:android-maps-utils:2.3.0'
+
+    // 이미지 저장소
+    implementation 'com.cloudinary:cloudinary-android:2.3.1'
+    implementation 'com.cloudinary:cloudinary-core:1.29.0'
+
+    // Kakao login
+    implementation "com.kakao.sdk:v2-user:2.20.1"
+
+    // Test
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+}
+
+// 중복 라이브러리 제거
+configurations.all {
+    exclude group: 'com.intellij', module: 'annotations'
+}

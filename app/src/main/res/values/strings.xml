@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">bobFriend</string>
+    <string-array name="distance_options">
+        <item>1km</item>
+        <item>3km</item>
+        <item>5km</item>
+        <item>10km</item>
+        <item>전체</item>
+    </string-array>
+    <string name="preview_profile">프로필 미리보기</string>
+    <string name="profile_history">프로필 히스토리 이미지</string>
+    <string name="arrow_icon">화살표</string>
+    <string name="menu_icon">설정 아이콘</string>
+    <string name="default_web_client_id">646496143935-lv49b2fd10oqsfm6603od9mk20g7u7im.apps.googleusercontent.com</string>
+    <string name="kakao_native_app_key">3b046259938a8c34ad861d33f7a58969</string>
+    <string name="google_map_app_key">AIzaSyABXKdRL_p5HKxj6wHFBovcB7ENtt3rPGA</string>
+</resources>
